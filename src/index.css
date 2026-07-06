@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Sora:wght@100..800&family=Space+Grotesk:wght@300..700&display=swap');
+@import "tailwindcss";
+
+body {
+  font-family: "Space Grotesk", sans-serif;
+}
+@layer components {
+  .btn-primary {
+    @apply px-4 py-2 border border-black text-white bg-black rounded-lg transition duration-300 cursor-pointer active:scale-95 ;
+  }
+}
+.underline-white {
+  position: relative;
+  display: inline-block;
+}
+
+.underline-white::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 0;
+  height: 2px;
+  background: white;
+  transition: width 0.3s ease;
+}
+
+.underline-white:hover::after {
+  width: 100%;
+}
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(150px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.slide-right {
+  animation: slideInRight 1s ease-out forwards;
+}
+
+body {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+@keyframes slideBrands {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.brand-slider {
+  animation: slideBrands 20s linear infinite;
+}
+
+.brand-slider:hover {
+  animation-play-state: paused;
+}
+
+.reveal-up {
+  opacity: 0;
+  transform: translateY(80px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal-up.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.progress-92 {
+  width: 0;
+  animation: fill92 1.8s ease-out forwards;
+}
+
+.progress-75 {
+  width: 0;
+  animation: fill75 1.8s ease-out forwards;
+}
+
+.progress-95 {
+  width: 0;
+  animation: fill95 1.8s ease-out forwards;
+}
+
+@keyframes fill92 {
+  from {
+    width: 0;
+  }
+  to {
+    width: 92%;
+  }
+}
+
+@keyframes fill75 {
+  from {
+    width: 0;
+  }
+  to {
+    width: 75%;
+  }
+}
+
+@keyframes fill95 {
+  from {
+    width: 0;
+  }
+  to {
+    width: 95%;
+  }
+}

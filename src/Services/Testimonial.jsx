@@ -40,7 +40,7 @@ const Testimonial = () => {
             <img
               src="/Harsh.png"
               alt="testimonial"
-              className="rounded-[30px] border-8 border-black w-full max-w-[132.5]"
+              className="rounded-[30px] border-8 mr-2 border-black w-auto h-auto "
             />
 
           </div>

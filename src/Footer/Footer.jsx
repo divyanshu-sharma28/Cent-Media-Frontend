@@ -3,6 +3,7 @@ import { useState } from "react";
 import { FaFacebookF, FaTwitter, FaInstagram, FaLinkedinIn } from "react-icons/fa";
 import { IoSend } from "react-icons/io5";
 import toast from "react-hot-toast";
+import { Link } from "react-router-dom";
 import axios from "axios";
 
 const Footer = () => {
@@ -91,18 +92,28 @@ const handleSubmit = async (e) => {
         <div>
           <h4 className="font-bold text-2xl mb-5">Cent Media</h4>
           <ul className="space-y-4 text-gray-500 text-xl">
-            <li>About Us</li>
-            <li>Our Services</li>
-            <li>Exclusive Creators</li>
-            <li>Contact</li>
-            </ul>
+            <li><Link to="/about">About Us</Link></li>
+            <li><Link to="/services">Services</Link></li>
+            <li><Link to="/creators">Creators</Link></li>
+            <li><Link to="/contact">Contact</Link></li>
+          </ul>
         </div>
 
         <div>
           <h4 className="font-bold text-2xl mb-5">Connect</h4>
           <ul className="space-y-4 text-gray-500 text-xl">
-            <li>WhatsApp</li>
-            <li>Instagram</li>
+            <li className="cursor-pointer" onClick={() =>
+                  window.open(
+                          "https://wa.me/919839159951?text=Hi%20I%20want%20to%20know%20more%20about%20Cent%20Media",
+                          "_blank"
+                            )
+                          }>WhatsApp</li>
+            <li className="cursor-pointer" onClick={() =>
+                  window.open(
+                          "https://www.instagram.com/centmedia.in/?hl=en",
+                          "_blank"
+                            )
+                          }>Instagram</li>
           </ul>
         </div>
 
